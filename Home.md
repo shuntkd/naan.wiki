@@ -3,11 +3,11 @@
 *  Twitterログイン機能がある。
 *  お店情報にコメントができる。
 
-![](https://github.com/shuntkd/naan/wiki/shop.png)
+![お店詳細画面](https://github.com/shuntkd/naan/wiki/shop.png)
 
-*  おすすめのお店を"よく行くよ"ボタンで登録でき、"よく行くよ"ボタンで登録されたお店がトップページのスライドショーにランダムに表示される。
+*  おすすめのお店を`よく行くよ`ボタンで登録でき、`よく行くよ`ボタンで登録されたお店がトップページのスライドショーにランダムに表示される。
 
-![](https://github.com/shuntkd/naan/wiki/top.png)
+![トップ画面](https://github.com/shuntkd/naan/wiki/top.png)
 
 
 ***
